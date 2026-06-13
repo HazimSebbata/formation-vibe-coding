@@ -179,6 +179,45 @@
 
     .cta-btn svg { flex-shrink: 0; }
 
+    .hero-venture {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      background: rgba(201, 168, 76, 0.08);
+      border: 1px solid rgba(201, 168, 76, 0.3);
+      border-radius: 6px;
+      padding: 0.5rem 1rem;
+      text-decoration: none;
+      margin-bottom: 1.4rem;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .hero-venture:hover {
+      background: rgba(201, 168, 76, 0.16);
+      border-color: var(--gold);
+    }
+
+    .hero-venture-label {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .hero-venture-divider {
+      width: 1px;
+      height: 14px;
+      background: var(--border);
+      flex-shrink: 0;
+    }
+
+    .hero-venture-name {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text);
+    }
+
     /* ── METRICS ─────────────────────────────────────────── */
     .section-metrics {
       background: var(--navy2);
@@ -485,6 +524,12 @@
         <p class="hero-eyebrow" data-i18n="eyebrow">Entrepreneur &amp; Leader Fintech · Casablanca, Maroc</p>
         <h1 class="hero-name" id="hero-heading">Hazim Sebbata</h1>
         <p class="hero-title" data-i18n="heroTitle">Ex-CEO Cash Plus · Fondateur · Architecte de l'inclusion financière au Maroc</p>
+        <a href="https://www.screenedge.africa/" target="_blank" rel="noopener noreferrer" class="hero-venture">
+          <span class="hero-venture-label" data-i18n="ventureLabel">Venture actuelle</span>
+          <span class="hero-venture-divider" aria-hidden="true"></span>
+          <span class="hero-venture-name">Founder &amp; CEO — ScreenEdge</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="color:var(--muted);flex-shrink:0" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
         <p class="hero-tagline" data-i18n="heroTagline">Plus d'une décennie à bâtir le plus grand réseau de paiement indépendant du Maroc. Aujourd'hui, un nouveau chapitre au service de l'accès financier, du climat et de la confiance numérique.</p>
         <a href="https://www.linkedin.com/in/hazim-sebbata-b5a22228/" target="_blank" rel="noopener noreferrer" class="cta-btn">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452H17.21v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.999V9h3.114v1.561h.046c.434-.822 1.492-1.69 3.072-1.69 3.288 0 3.895 2.164 3.895 4.979v6.602zM5.337 7.433a1.807 1.807 0 01-1.807-1.808c0-.998.809-1.808 1.807-1.808.997 0 1.808.81 1.808 1.808 0 .999-.811 1.808-1.808 1.808zm1.56 13.019H3.775V9h3.122v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
@@ -627,6 +672,7 @@
         heroTitle:    "Ex-CEO Cash Plus · Fondateur · Architecte de l'inclusion financière au Maroc",
         heroTagline:  "Plus d'une décennie à bâtir le plus grand réseau de paiement indépendant du Maroc. Aujourd'hui, un nouveau chapitre au service de l'accès financier, du climat et de la confiance numérique.",
         ctaLabel:     "Se connecter sur LinkedIn",
+        ventureLabel: "Venture actuelle",
         metricsLabel: "Impact & Scale",
         metricsTitle: "Des chiffres qui parlent d'eux-mêmes",
         m1: "Points de service Cash Plus",
@@ -665,6 +711,7 @@
         heroTitle:    "Ex-CEO Cash Plus · Founder · Architect of financial inclusion in Morocco",
         heroTagline:  "More than a decade building Morocco's largest independent payment network. Now, a new chapter focused on financial access, climate, and digital trust.",
         ctaLabel:     "Connect on LinkedIn",
+        ventureLabel: "Current venture",
         metricsLabel: "Impact & Scale",
         metricsTitle: "Numbers that speak for themselves",
         m1: "Cash Plus service points",
@@ -703,6 +750,7 @@
         heroTitle:    "الرئيس التنفيذي السابق لـ Cash Plus · مؤسس · مهندس الشمول المالي في المغرب",
         heroTagline:  "أكثر من عقد في بناء أكبر شبكة دفع مستقلة في المغرب. اليوم، فصل جديد يخدم الوصول المالي والمناخ والثقة الرقمية.",
         ctaLabel:     "التواصل على LinkedIn",
+        ventureLabel: "المشروع الحالي",
         metricsLabel: "الأثر والحجم",
         metricsTitle: "أرقام تتحدث عن نفسها",
         m1: "نقطة خدمة Cash Plus",
