@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hazim Sebbata — Entrepreneur & Leader Fintech</title>
+  <meta name="description" content="Hazim Sebbata — Ex-CEO Cash Plus, entrepreneur fintech de référence au Maroc. Architecte de la démocratisation des paiements pour 19 000+ points de service." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:       #0C1A2E;
+      --navy2:      #0F2240;
+      --gold:       #C9A84C;
+      --gold-light: #D9BA6C;
+      --text:       #FAFAF8;
+      --muted:      #A8B2C1;
+      --border:     #1E3A5F;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--navy);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    /* ── HEADER ─────────────────────────────────────────── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(12, 26, 46, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text);
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .logo span { color: var(--gold); }
+
+    .lang-switcher { display: flex; gap: 0.4rem; }
+
+    .lang-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.3rem 0.65rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+      letter-spacing: 0.04em;
+    }
+
+    .lang-btn:hover,
+    .lang-btn.active {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: rgba(201, 168, 76, 0.08);
+    }
+
+    /* ── HERO ────────────────────────────────────────────── */
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 5rem 1.5rem 4rem;
+      display: flex;
+      align-items: center;
+      gap: 4rem;
+    }
+
+    .hero-photo { flex-shrink: 0; }
+
+    .hero-photo img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--gold);
+    }
+
+    .hero-initials {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--navy);
+      border: 3px solid var(--gold);
+      flex-shrink: 0;
+    }
+
+    .hero-content { flex: 1; }
+
+    .hero-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-name {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-title {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 1.2rem;
+      font-weight: 400;
+    }
+
+    .hero-tagline {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      max-width: 520px;
+      margin-bottom: 2rem;
+      color: #D0D9E4;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 0.85rem 1.8rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+      letter-spacing: 0.01em;
+    }
+
+    .cta-btn:hover {
+      background: var(--gold-light);
+      transform: translateY(-1px);
+    }
+
+    .cta-btn svg { flex-shrink: 0; }
+
+    /* ── METRICS ─────────────────────────────────────────── */
+    .section-metrics {
+      background: var(--navy2);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 4.5rem 1.5rem;
+    }
+
+    .metrics-inner { max-width: 1100px; margin: 0 auto; }
+
+    .section-label {
+      text-align: center;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .metric-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      transition: border-color 0.2s;
+    }
+
+    .metric-card:hover { border-color: rgba(201,168,76,0.4); }
+
+    .metric-value {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .metric-label {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    /* ── THEMES ──────────────────────────────────────────── */
+    .section-themes { padding: 5rem 1.5rem; }
+
+    .themes-inner { max-width: 1100px; margin: 0 auto; }
+
+    .themes-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    .theme-card {
+      background: var(--navy2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2.2rem;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .theme-card:hover {
+      border-color: rgba(201,168,76,0.35);
+      transform: translateY(-2px);
+    }
+
+    .theme-icon {
+      font-size: 1.9rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .theme-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+
+    .theme-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    /* ── VISION ──────────────────────────────────────────── */
+    .section-vision {
+      background: var(--navy2);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 5rem 1.5rem;
+    }
+
+    .vision-inner { max-width: 1100px; margin: 0 auto; }
+
+    .vision-intro {
+      max-width: 640px;
+      margin: 0 auto 3rem;
+      text-align: center;
+      font-size: 1.05rem;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .vision-challenges {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .challenge-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .challenge-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 3px;
+      background: var(--gold);
+    }
+
+    .challenge-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: rgba(201,168,76,0.18);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .challenge-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* ── MEDIA ───────────────────────────────────────────── */
+    .section-media { padding: 5rem 1.5rem; }
+
+    .media-inner { max-width: 1100px; margin: 0 auto; }
+
+    .quote-block {
+      background: var(--navy2);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 0 10px 10px 0;
+      padding: 2rem 2.5rem;
+      margin-bottom: 2.5rem;
+      max-width: 680px;
+    }
+
+    html[dir="rtl"] .quote-block {
+      border-left: 1px solid var(--border);
+      border-right: 4px solid var(--gold);
+      border-radius: 10px 0 0 10px;
+    }
+
+    .quote-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-style: italic;
+      color: var(--text);
+      margin-bottom: 0.8rem;
+      line-height: 1.6;
+    }
+
+    .quote-source {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .media-mentions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .media-pill {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      padding: 0.55rem 1.1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .media-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* ── FOOTER ──────────────────────────────────────────── */
+    footer {
+      background: var(--navy2);
+      border-top: 1px solid var(--border);
+      padding: 3.5rem 1.5rem;
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.8rem;
+      text-align: center;
+    }
+
+    .footer-tagline {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      max-width: 480px;
+      line-height: 1.5;
+    }
+
+    .footer-copy {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* ── RESPONSIVE ──────────────────────────────────────── */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 3rem 1.5rem;
+        gap: 2rem;
+      }
+
+      .hero-tagline { margin-left: auto; margin-right: auto; }
+
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+
+      .themes-grid { grid-template-columns: 1fr; }
+
+      .vision-challenges { grid-template-columns: 1fr; }
+
+      .header-inner { flex-wrap: wrap; }
+    }
+
+    @media (max-width: 480px) {
+      .metrics-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <span class="logo">Hazim <span>Sebbata</span></span>
+      <nav class="lang-switcher" aria-label="Sélecteur de langue">
+        <button class="lang-btn active" data-lang="fr" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" data-lang="ar" onclick="setLang('ar')">AR</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── HERO ── -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-photo">
+        <img id="hero-img" src="photo.jpg" alt="Hazim Sebbata"
+          onerror="this.style.display='none';document.getElementById('hero-initials').style.display='flex';" />
+        <div class="hero-initials" id="hero-initials" aria-hidden="true">HS</div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-i18n="eyebrow">Entrepreneur &amp; Leader Fintech · Casablanca, Maroc</p>
+        <h1 class="hero-name" id="hero-heading">Hazim Sebbata</h1>
+        <p class="hero-title" data-i18n="heroTitle">Ex-CEO Cash Plus · Fondateur · Architecte de l'inclusion financière au Maroc</p>
+        <p class="hero-tagline" data-i18n="heroTagline">Plus d'une décennie à bâtir le plus grand réseau de paiement indépendant du Maroc. Aujourd'hui, un nouveau chapitre au service de l'accès financier, du climat et de la confiance numérique.</p>
+        <a href="https://www.linkedin.com/in/hazim-sebbata-b5a22228/" target="_blank" rel="noopener noreferrer" class="cta-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452H17.21v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.999V9h3.114v1.561h.046c.434-.822 1.492-1.69 3.072-1.69 3.288 0 3.895 2.164 3.895 4.979v6.602zM5.337 7.433a1.807 1.807 0 01-1.807-1.808c0-.998.809-1.808 1.807-1.808.997 0 1.808.81 1.808 1.808 0 .999-.811 1.808-1.808 1.808zm1.56 13.019H3.775V9h3.122v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <span data-i18n="ctaLabel">Se connecter sur LinkedIn</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ── MÉTRIQUES ── -->
+    <section class="section-metrics" aria-label="Chiffres clés">
+      <div class="metrics-inner">
+        <p class="section-label" data-i18n="metricsLabel">Impact &amp; Scale</p>
+        <h2 class="section-title" data-i18n="metricsTitle">Des chiffres qui parlent d'eux-mêmes</h2>
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-value">19 000+</div>
+            <div class="metric-label" data-i18n="m1">Points de service Cash Plus</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">×30</div>
+            <div class="metric-label" data-i18n="m2">Croissance du chiffre d'affaires</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">×70</div>
+            <div class="metric-label" data-i18n="m3">Croissance de l'EBITDA</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">1 700+</div>
+            <div class="metric-label" data-i18n="m4">Employés</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">10 000+</div>
+            <div class="metric-label" data-i18n="m5">Associés franchise</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">160+</div>
+            <div class="metric-label" data-i18n="m6">Services financiers disponibles</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── THÈMES ── -->
+    <section class="section-themes" aria-label="Thèmes de travail">
+      <div class="themes-inner">
+        <p class="section-label" data-i18n="themesLabel">Axes d'expertise</p>
+        <h2 class="section-title" data-i18n="themesTitle">Les thèmes qui définissent son travail</h2>
+        <div class="themes-grid">
+          <div class="theme-card">
+            <span class="theme-icon" aria-hidden="true">🌍</span>
+            <h3 class="theme-name" data-i18n="t1Name">Inclusion Financière</h3>
+            <p class="theme-desc" data-i18n="t1Desc">Rendre les services financiers accessibles aux populations exclues du système bancaire traditionnel. Un réseau de 19 000+ points de service comme preuve d'impact.</p>
+          </div>
+          <div class="theme-card">
+            <span class="theme-icon" aria-hidden="true">⚡</span>
+            <h3 class="theme-name" data-i18n="t2Name">Transformation Digitale</h3>
+            <p class="theme-desc" data-i18n="t2Desc">Refonte des systèmes cœur, CRM, conformité et automatisation d'une organisation de 1 700+ personnes. De l'ambition à l'exécution à grande échelle.</p>
+          </div>
+          <div class="theme-card">
+            <span class="theme-icon" aria-hidden="true">🚀</span>
+            <h3 class="theme-name" data-i18n="t3Name">Entrepreneuriat à Impact</h3>
+            <p class="theme-desc" data-i18n="t3Desc">Nouvelles ventures à l'intersection de l'accès financier, de la transition climatique et de la confiance numérique. Bâtir ce qui compte.</p>
+          </div>
+          <div class="theme-card">
+            <span class="theme-icon" aria-hidden="true">🤝</span>
+            <h3 class="theme-name" data-i18n="t4Name">Leadership Humain</h3>
+            <p class="theme-desc" data-i18n="t4Desc">Approche centrée sur l'humain : coaching, développement du talent, culture de leadership et de sens. Parce que les grandes organisations se bâtissent autour des hommes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── VISION ── -->
+    <section class="section-vision" aria-label="Prochaine étape">
+      <div class="vision-inner">
+        <p class="section-label" data-i18n="visionLabel">Nouveau chapitre</p>
+        <h2 class="section-title" data-i18n="visionTitle">La prochaine étape</h2>
+        <p class="vision-intro" data-i18n="visionIntro">Après avoir bâti l'un des réseaux fintech les plus importants du Maroc, Hazim Sebbata se tourne vers les défis qui façonneront la prochaine décennie.</p>
+        <div class="vision-challenges">
+          <div class="challenge-card">
+            <div class="challenge-num">01</div>
+            <div class="challenge-title" data-i18n="c1">L'accès financier</div>
+          </div>
+          <div class="challenge-card">
+            <div class="challenge-num">02</div>
+            <div class="challenge-title" data-i18n="c2">La transition climatique</div>
+          </div>
+          <div class="challenge-card">
+            <div class="challenge-num">03</div>
+            <div class="challenge-title" data-i18n="c3">La confiance numérique</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── MÉDIAS ── -->
+    <section class="section-media" aria-label="Présence médias et citations">
+      <div class="media-inner">
+        <p class="section-label" data-i18n="mediaLabel">Médias &amp; Citations</p>
+        <h2 class="section-title" data-i18n="mediaTitle">Ce qu'on dit de lui</h2>
+        <blockquote class="quote-block">
+          <p class="quote-text" data-i18n="quoteText">"On cherche à faciliter la vie aux Marocains."</p>
+          <footer class="quote-source" data-i18n="quoteSource">— Maroc Hebdo</footer>
+        </blockquote>
+        <div class="media-mentions" role="list">
+          <div class="media-pill" role="listitem">
+            <span class="media-dot" aria-hidden="true"></span>
+            <span data-i18n="media1">Voice of FinTech — Making payments painless</span>
+          </div>
+          <div class="media-pill" role="listitem">
+            <span class="media-dot" aria-hidden="true"></span>
+            <span data-i18n="media2">Maroc Hebdo — Interview</span>
+          </div>
+          <div class="media-pill" role="listitem">
+            <span class="media-dot" aria-hidden="true"></span>
+            <span data-i18n="media3">The Org — General Manager, Cash Plus SA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-tagline" data-i18n="footerTagline">Prêt à explorer les prochains défis ensemble ?</p>
+      <a href="https://www.linkedin.com/in/hazim-sebbata-b5a22228/" target="_blank" rel="noopener noreferrer" class="cta-btn" aria-label="Se connecter avec Hazim Sebbata sur LinkedIn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452H17.21v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.999V9h3.114v1.561h.046c.434-.822 1.492-1.69 3.072-1.69 3.288 0 3.895 2.164 3.895 4.979v6.602zM5.337 7.433a1.807 1.807 0 01-1.807-1.808c0-.998.809-1.808 1.807-1.808.997 0 1.808.81 1.808 1.808 0 .999-.811 1.808-1.808 1.808zm1.56 13.019H3.775V9h3.122v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        <span data-i18n="ctaLabel">Se connecter sur LinkedIn</span>
+      </a>
+      <p class="footer-copy">© 2026 Hazim Sebbata — Casablanca, Maroc</p>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      fr: {
+        eyebrow:      "Entrepreneur & Leader Fintech · Casablanca, Maroc",
+        heroTitle:    "Ex-CEO Cash Plus · Fondateur · Architecte de l'inclusion financière au Maroc",
+        heroTagline:  "Plus d'une décennie à bâtir le plus grand réseau de paiement indépendant du Maroc. Aujourd'hui, un nouveau chapitre au service de l'accès financier, du climat et de la confiance numérique.",
+        ctaLabel:     "Se connecter sur LinkedIn",
+        metricsLabel: "Impact & Scale",
+        metricsTitle: "Des chiffres qui parlent d'eux-mêmes",
+        m1: "Points de service Cash Plus",
+        m2: "Croissance du chiffre d'affaires",
+        m3: "Croissance de l'EBITDA",
+        m4: "Employés",
+        m5: "Associés franchise",
+        m6: "Services financiers disponibles",
+        themesLabel:  "Axes d'expertise",
+        themesTitle:  "Les thèmes qui définissent son travail",
+        t1Name: "Inclusion Financière",
+        t1Desc: "Rendre les services financiers accessibles aux populations exclues du système bancaire traditionnel. Un réseau de 19 000+ points de service comme preuve d'impact.",
+        t2Name: "Transformation Digitale",
+        t2Desc: "Refonte des systèmes cœur, CRM, conformité et automatisation d'une organisation de 1 700+ personnes. De l'ambition à l'exécution à grande échelle.",
+        t3Name: "Entrepreneuriat à Impact",
+        t3Desc: "Nouvelles ventures à l'intersection de l'accès financier, de la transition climatique et de la confiance numérique. Bâtir ce qui compte.",
+        t4Name: "Leadership Humain",
+        t4Desc: "Approche centrée sur l'humain : coaching, développement du talent, culture de leadership et de sens. Parce que les grandes organisations se bâtissent autour des hommes.",
+        visionLabel:  "Nouveau chapitre",
+        visionTitle:  "La prochaine étape",
+        visionIntro:  "Après avoir bâti l'un des réseaux fintech les plus importants du Maroc, Hazim Sebbata se tourne vers les défis qui façonneront la prochaine décennie.",
+        c1: "L'accès financier",
+        c2: "La transition climatique",
+        c3: "La confiance numérique",
+        mediaLabel:   "Médias & Citations",
+        mediaTitle:   "Ce qu'on dit de lui",
+        quoteText:    '"On cherche à faciliter la vie aux Marocains."',
+        quoteSource:  "— Maroc Hebdo",
+        media1: "Voice of FinTech — Making payments painless",
+        media2: "Maroc Hebdo — Interview",
+        media3: "The Org — General Manager, Cash Plus SA",
+        footerTagline:"Prêt à explorer les prochains défis ensemble ?",
+      },
+      en: {
+        eyebrow:      "Entrepreneur & Fintech Leader · Casablanca, Morocco",
+        heroTitle:    "Ex-CEO Cash Plus · Founder · Architect of financial inclusion in Morocco",
+        heroTagline:  "More than a decade building Morocco's largest independent payment network. Now, a new chapter focused on financial access, climate, and digital trust.",
+        ctaLabel:     "Connect on LinkedIn",
+        metricsLabel: "Impact & Scale",
+        metricsTitle: "Numbers that speak for themselves",
+        m1: "Cash Plus service points",
+        m2: "Revenue growth",
+        m3: "EBITDA growth",
+        m4: "Employees",
+        m5: "Franchise partners",
+        m6: "Financial services available",
+        themesLabel:  "Areas of expertise",
+        themesTitle:  "The themes that define his work",
+        t1Name: "Financial Inclusion",
+        t1Desc: "Making financial services accessible to populations excluded from the traditional banking system. A network of 19,000+ service points as proof of impact.",
+        t2Name: "Digital Transformation",
+        t2Desc: "Overhauling core systems, CRM, compliance and automation for an organization of 1,700+ people. From ambition to large-scale execution.",
+        t3Name: "Impact Entrepreneurship",
+        t3Desc: "New ventures at the intersection of financial access, climate transition, and digital trust. Building what matters.",
+        t4Name: "Human Leadership",
+        t4Desc: "A human-centered approach: coaching, talent development, leadership culture and purpose. Because great organizations are built around people.",
+        visionLabel:  "New chapter",
+        visionTitle:  "The next step",
+        visionIntro:  "Having built one of Morocco's most significant fintech networks, Hazim Sebbata now turns to the challenges that will shape the next decade.",
+        c1: "Financial access",
+        c2: "Climate transition",
+        c3: "Digital trust",
+        mediaLabel:   "Media & Quotes",
+        mediaTitle:   "What they say",
+        quoteText:    '"We seek to make life easier for Moroccans."',
+        quoteSource:  "— Maroc Hebdo",
+        media1: "Voice of FinTech — Making payments painless",
+        media2: "Maroc Hebdo — Interview",
+        media3: "The Org — General Manager, Cash Plus SA",
+        footerTagline:"Ready to explore the next challenges together?",
+      },
+      ar: {
+        eyebrow:      "رائد أعمال وقائد في قطاع التكنولوجيا المالية · الدار البيضاء، المغرب",
+        heroTitle:    "الرئيس التنفيذي السابق لـ Cash Plus · مؤسس · مهندس الشمول المالي في المغرب",
+        heroTagline:  "أكثر من عقد في بناء أكبر شبكة دفع مستقلة في المغرب. اليوم، فصل جديد يخدم الوصول المالي والمناخ والثقة الرقمية.",
+        ctaLabel:     "التواصل على LinkedIn",
+        metricsLabel: "الأثر والحجم",
+        metricsTitle: "أرقام تتحدث عن نفسها",
+        m1: "نقطة خدمة Cash Plus",
+        m2: "نمو رقم الأعمال",
+        m3: "نمو الأرباح قبل الفوائد والضرائب",
+        m4: "موظف",
+        m5: "شريك امتياز",
+        m6: "خدمة مالية متاحة",
+        themesLabel:  "مجالات الخبرة",
+        themesTitle:  "المحاور التي تُعرّف عمله",
+        t1Name: "الشمول المالي",
+        t1Desc: "جعل الخدمات المالية في متناول الفئات المحرومة من النظام المصرفي التقليدي. شبكة تضم أكثر من 19,000 نقطة خدمة دليلٌ على الأثر الحقيقي.",
+        t2Name: "التحول الرقمي",
+        t2Desc: "إعادة هيكلة الأنظمة الأساسية وإدارة علاقات العملاء والامتثال وأتمتة منظمة تضم أكثر من 1,700 موظف.",
+        t3Name: "ريادة الأعمال ذات الأثر",
+        t3Desc: "مشاريع جديدة عند تقاطع الوصول المالي والانتقال المناخي والثقة الرقمية. بناء ما يهم.",
+        t4Name: "القيادة الإنسانية",
+        t4Desc: "نهج يضع الإنسان في المركز: التدريب، تطوير المواهب، ثقافة القيادة والمعنى. لأن المنظمات العظيمة تُبنى حول البشر.",
+        visionLabel:  "فصل جديد",
+        visionTitle:  "الخطوة التالية",
+        visionIntro:  "بعد بناء إحدى أهم شبكات التكنولوجيا المالية في المغرب، يتجه حازم سبّاطة نحو التحديات التي ستشكّل العقد القادم.",
+        c1: "الوصول المالي",
+        c2: "الانتقال المناخي",
+        c3: "الثقة الرقمية",
+        mediaLabel:   "الإعلام والاقتباسات",
+        mediaTitle:   "ما يُقال عنه",
+        quoteText:    '"نسعى إلى تسهيل الحياة على المغاربة."',
+        quoteSource:  "— مجلة مراكش هبدو",
+        media1: "Voice of FinTech — جعل المدفوعات سلسة",
+        media2: "Maroc Hebdo — مقابلة",
+        media3: "The Org — المدير العام، Cash Plus SA",
+        footerTagline:"مستعد لاستكشاف التحديات القادمة معاً؟",
+      }
+    };
+
+    function setLang(lang) {
+      const t = translations[lang];
+      if (!t) return;
+      document.documentElement.setAttribute('lang', lang);
+      document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+      });
+    }
+
+    // Photo fallback on load
+    window.addEventListener('load', function () {
+      const img = document.getElementById('hero-img');
+      if (!img || img.naturalWidth === 0) {
+        if (img) img.style.display = 'none';
+        document.getElementById('hero-initials').style.display = 'flex';
+      }
+    });
+  </script>
+
+</body>
+</html>

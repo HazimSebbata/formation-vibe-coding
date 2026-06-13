@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(ls /Users/HazimSebbata/Dropbox/hSebbata/- NUDGE/AYADI/FormationVibeCoding/)",
+      "Read(/Users/HazimSebbata/Dropbox/hSebbata/- NUDGE/AYADI/FormationVibeCoding/**)",
+      "Bash(ls -la /Users/HazimSebbata/Dropbox/hSebbata/- NUDGE/AYADI/FormationVibeCoding/)",
+      "Bash(ls -la /Users/HazimSebbata/Dropbox/hSebbata/- NUDGE/AYADI/FormationVibeCoding/.claude/)"
+    ]
+  }
+}
